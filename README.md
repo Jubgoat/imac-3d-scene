@@ -1,4 +1,4 @@
-\# iMac 3D Scene
+# iMac 3D Scene
 
 
 
@@ -6,7 +6,7 @@ A 3D scene of an iMac on a desk, built with C++ and OpenGL for my computational 
 
 
 
-\## What the Scene Contains
+## What the Scene Contains
 
 
 
@@ -14,7 +14,7 @@ The scene is built from basic 3D shapes combined and transformed to make the iMa
 
 
 
-\## Controls
+## Controls
 
 
 
@@ -30,7 +30,7 @@ The Imac folder holds the final scene. The Project one folder holds my earlier w
 
 
 
-\## How to Build and Run
+## How to Build and Run
 
 
 
@@ -46,7 +46,7 @@ git clone https://github.com/Jubgoat/imac-3d-scene.git
 
 
 
-\## Design Decisions
+## Design Decisions
 
 
 
@@ -54,9 +54,9 @@ I kept the geometry simple and let the textures and lighting do most of the work
 
 
 
-\## Author
+## Author
 
 
 
-Zack Crostreet, Southern New Hampshire University
+Zack Crostreet
 
